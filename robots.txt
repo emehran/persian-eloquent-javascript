@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eloquentjs.ir/sitemap.xml
+# LLM-friendly index: https://eloquentjs.ir/llms.txt

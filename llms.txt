@@ -1,0 +1,31 @@
+# جاوااسکریپت شیوا (Eloquent JavaScript - Persian Translation)
+
+> ترجمه فارسی کتاب Eloquent JavaScript (ویرایش سوم) اثر Marijn Haverbeke، ترجمه مهران عفتی (Mehran Effati). آموزش مدرن جاوااسکریپت، برنامه‌نویسی وب در مرورگر و Node.js.
+
+- وب‌سایت اصلی: https://eloquentjs.ir/
+- نسخه کامل متنی کتاب (برای LLMها): https://eloquentjs.ir/llms-full.txt
+
+## فهرست فصل‌ها (نسخه Markdown و HTML)
+
+- [مقدمه: مقدمه](https://eloquentjs.ir/md/00_intro.md) ([نسخه وب](https://eloquentjs.ir/00_intro.html))
+- [فصل 1: مقدارها، انواع داده و عملگرها](https://eloquentjs.ir/md/01_values.md) ([نسخه وب](https://eloquentjs.ir/01_values.html))
+- [فصل 2: ساختار برنامه](https://eloquentjs.ir/md/02_program_structure.md) ([نسخه وب](https://eloquentjs.ir/02_program_structure.html))
+- [فصل 3: توابع](https://eloquentjs.ir/md/03_functions.md) ([نسخه وب](https://eloquentjs.ir/03_functions.html))
+- [فصل 4: ساختارهای داده: اشیاء و آرایه‌ها](https://eloquentjs.ir/md/04_data.md) ([نسخه وب](https://eloquentjs.ir/04_data.html))
+- [فصل 5: توابع رده‌بالا](https://eloquentjs.ir/md/05_higher_order.md) ([نسخه وب](https://eloquentjs.ir/05_higher_order.html))
+- [فصل 6: زندگی اسرارآمیز اشیاء](https://eloquentjs.ir/md/06_object.md) ([نسخه وب](https://eloquentjs.ir/06_object.html))
+- [فصل 7: پروژه: ساخت یک ربات](https://eloquentjs.ir/md/07_robot.md) ([نسخه وب](https://eloquentjs.ir/07_robot.html))
+- [فصل 8: باگ‌ها و خطاها](https://eloquentjs.ir/md/08_error.md) ([نسخه وب](https://eloquentjs.ir/08_error.html))
+- [فصل 9: عبارات باقاعده](https://eloquentjs.ir/md/09_regexp.md) ([نسخه وب](https://eloquentjs.ir/09_regexp.html))
+- [فصل 10: ماژول‌ها](https://eloquentjs.ir/md/10_modules.md) ([نسخه وب](https://eloquentjs.ir/10_modules.html))
+- [فصل 11: برنامه‌نویسی ناهمگام](https://eloquentjs.ir/md/11_async.md) ([نسخه وب](https://eloquentjs.ir/11_async.html))
+- [فصل 12: پروژه: نوشتن یک زبان برنامه‌نویسی](https://eloquentjs.ir/md/12_language.md) ([نسخه وب](https://eloquentjs.ir/12_language.html))
+- [فصل 13: جاوااسکریپت و مرورگر](https://eloquentjs.ir/md/13_browser.md) ([نسخه وب](https://eloquentjs.ir/13_browser.html))
+- [فصل 14: DOM یا مدل شیء سند](https://eloquentjs.ir/md/14_dom.md) ([نسخه وب](https://eloquentjs.ir/14_dom.html))
+- [فصل 15: رسیدگی به رخدادها](https://eloquentjs.ir/md/15_event.md) ([نسخه وب](https://eloquentjs.ir/15_event.html))
+- [فصل 16: پروژه: ساخت یک بازی پرشی](https://eloquentjs.ir/md/16_game.md) ([نسخه وب](https://eloquentjs.ir/16_game.html))
+- [فصل 17: ترسیم روی Canvas](https://eloquentjs.ir/md/17_canvas.md) ([نسخه وب](https://eloquentjs.ir/17_canvas.html))
+- [فصل 18: HTTP و فرم‌ها](https://eloquentjs.ir/md/18_http.md) ([نسخه وب](https://eloquentjs.ir/18_http.html))
+- [فصل 19: پروژه: یک ویرایشگر پیکسلی](https://eloquentjs.ir/md/19_paint.md) ([نسخه وب](https://eloquentjs.ir/19_paint.html))
+- [فصل 20: Node.js](https://eloquentjs.ir/md/20_node.md) ([نسخه وب](https://eloquentjs.ir/20_node.html))
+- [فصل 21: پروژه: وب‌سایت اشتراک مهارت](https://eloquentjs.ir/md/21_skillsharing.md) ([نسخه وب](https://eloquentjs.ir/21_skillsharing.html))
